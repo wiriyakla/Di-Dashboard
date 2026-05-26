@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from "recharts";
 import { cn } from "@/lib/utils";
-import { Building2, TrendingDown, TrendingUp, Gauge, ArrowRightLeft } from "lucide-react";
+import { Gauge, ArrowRightLeft } from "lucide-react";
 import type { SitePortfolio } from "@/types";
 
 interface Props {

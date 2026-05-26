@@ -5,8 +5,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import {
-  DollarSign, Building2, Users, FileText, MessageSquareWarning, ThumbsUp, Landmark,
-  AlertTriangle, CheckCircle2, TrendingUp, TrendingDown, Shield,
+  DollarSign, Building2, Users, FileText, MessageSquareWarning, ThumbsUp,
+  AlertTriangle, CheckCircle2, Shield,
 } from "lucide-react";
 import type {
   ManagementFeeDebt, CommonFeeDebt, ManpowerRecord, ManagementContract,

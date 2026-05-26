@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
-import { DollarSign, AlertTriangle, Clock, ArrowUpRight } from "lucide-react";
+import { DollarSign, AlertTriangle, Clock } from "lucide-react";
 import type { ManagementFeeDebt } from "@/types";
 
 interface Props { data: ManagementFeeDebt[]; }

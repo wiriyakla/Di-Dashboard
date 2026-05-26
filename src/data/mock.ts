@@ -125,16 +125,15 @@ export const sitePortfolio: SitePortfolio = {
 // Contracts — 50 projects
 export const managementContracts: ManagementContract[] = SITES.map((name, i) => {
   const now = new Date("2026-05-13");
-  let status: ManagementContract["status"];
   let renewal: ManagementContract["renewalStatus"];
   let monthsFromNow: number;
   if (i < 20) { // red 40%
-    if (i < 10) { monthsFromNow = -intBetween(1, 6); status = "expired"; renewal = pick(["not-renewing", "pending"]); }
-    else { monthsFromNow = intBetween(1, 2); status = "expiring-60d"; renewal = "pending"; }
+    if (i < 10) { monthsFromNow = -intBetween(1, 6); renewal = pick(["not-renewing", "pending"]); }
+    else { monthsFromNow = intBetween(1, 2); renewal = "pending"; }
   } else if (i < 32) { // amber 24%
-    monthsFromNow = intBetween(1, 2); status = "expiring-60d"; renewal = "negotiating";
+    monthsFromNow = intBetween(1, 2); renewal = "negotiating";
   } else { // green 36%
-    monthsFromNow = intBetween(3, 24); status = monthsFromNow <= 2 ? "expiring-60d" : "active-60d-plus"; renewal = pick(["renewed", "pending"]);
+    monthsFromNow = intBetween(3, 24); renewal = pick(["renewed", "pending"]);
   }
   const endDate = new Date(now);
   endDate.setMonth(endDate.getMonth() + monthsFromNow);

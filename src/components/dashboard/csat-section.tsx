@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
 import { ThumbsUp, ThumbsDown, TrendingDown, Users, Award, AlertTriangle, Shield, Wrench, MessageCircle, CheckCircle } from "lucide-react";
-import type { CsatData, CsatSiteData, CsatCategory } from "@/types";
+import type { CsatData, CsatSiteData } from "@/types";
 
 interface Props { data: CsatData; }
 

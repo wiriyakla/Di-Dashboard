@@ -153,3 +153,34 @@ export interface CsatSiteData {
 export interface CsatData {
   sites: CsatSiteData[];
 }
+
+// ---------- MPW Budget Overall (จำนวนคนตามใบต้นทาง) ----------
+export type BudgetPositionKey = "bm" | "vm" | "ass" | "admin" | "concierge" | "tech_sup" | "tech";
+
+export interface BudgetOverallRollup {
+  type: string | null;            // "High Rise" | "Low Rise" | null
+  status: string | null;          // "Active" | "InActive"
+  sites: number;
+  bgTotal: number;
+  actTotal: number;
+  gapTotal: number;
+  fillPct: number | null;
+  byPosition: Record<BudgetPositionKey, { bg: number; act: number }>;
+}
+
+export interface BudgetSiteRow {
+  costCenter: string;
+  siteName: string;
+  type: string | null;
+  status: string | null;
+  bgTotal: number;
+  actTotal: number;
+  gapTotal: number;
+  fillPct: number | null;
+  byPosition: Record<BudgetPositionKey, { bg: number; act: number }>;
+}
+
+export interface BudgetOverallData {
+  rollups: BudgetOverallRollup[];
+  sites: BudgetSiteRow[];
+}

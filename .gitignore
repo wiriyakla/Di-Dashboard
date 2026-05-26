@@ -39,3 +39,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# data files + ETL artifacts (keep out of repo — contain customer data)
+/Data/
+response.html
+next-dev.*.log
+next-prod.*.log
+_etl_*.cjs
+_etl_*.json
+_sql_*.json
+_sql_*.sql
+_inspect_*.cjs
+_backfill_*.cjs
+_load_*.cjs
+_split_*.cjs
+_gen_*.cjs

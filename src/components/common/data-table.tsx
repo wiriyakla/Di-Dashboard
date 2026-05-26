@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, Maximize2, X } from "lucide-react";
-import { cn } from "@/lib/utils";
 
 interface Props {
   title: string;

@@ -1,6 +1,7 @@
 export { ManagementFeeSection } from "./management-fee-section";
 export { CommonFeeSection } from "./common-fee-section";
 export { ManpowerSection } from "./manpower-section";
+export { BudgetOverallSection } from "./budget-overall-section";
 export { SitePortfolioSection } from "./site-portfolio-section";
 export { ContractsSection } from "./contracts-section";
 export { ProjectScoreSection } from "./project-score-section";
@@ -8,3 +9,4 @@ export { EscrowSection } from "./escrow-section";
 export { ComplaintSection } from "./complaint-section";
 export { CsatSection } from "./csat-section";
 export { ExecutiveSummary } from "./executive-summary";
+export { ExecutiveMonitor } from "./executive-monitor";
